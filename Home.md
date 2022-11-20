@@ -1,6 +1,10 @@
 # Papis WIKI
 
 
-Some useful resources:
+The papis wiki is a place for users to share
+scripts, workflows and general information about papis.
 
-- [User scripts examples](#user-scripts "User script examples")
+Feel free to add any content you deem relevant.
+Also note that the code of conduct of the papis project
+still applies here.
+
