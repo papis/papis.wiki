@@ -1,3 +1,5 @@
+**NOTE**: This page is bound to be out of date as the website change.
+
 This page documents the currently available downloaders in `papis`. These are used when running 
 ```
 papis add <some-url>
