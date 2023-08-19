@@ -15,8 +15,8 @@ Below is a list of current (as of August 2023) list of downloaders. As the websi
 Website | Features | Notes
 :- | :- | :-
 [ACM: Association for Computing Machinery](https://www.acm.org/) | **S** **P** | 
-[ACS: American Chemical Society](https://www.acs.org/) | **S** **B** **P** | Disabled due to CloudFlare security features
-[Annual Reviews](https://www.annualreviews.org/) | **S** **B** **P** | Disabled due to CloudFlare security features
+[ACS: American Chemical Society](https://www.acs.org/) | **S** **B** **P** | Broken due to CloudFlare security features
+[Annual Reviews](https://www.annualreviews.org/) | **S** **B** **P** | Broken due to CloudFlare security features
 [APS: American Physical Society](https://www.aps.org/) | **S** **B** **P** |
 [CiteSeerX](https://citeseerx.ist.psu.edu/) | **S** **P** | 
 [Frontiers](https://www.frontiersin.org/) | **S** **B** **P** | ??
@@ -27,7 +27,7 @@ Website | Features | Notes
 [ScienceDirect](https://www.sciencedirect.com/) | **S** |
 [Scitation](https://www.scitation.org/) | **B** **P** | Supports AIP and AAPT publications
 [Springer](https://link.springer.com/) | **S** **B** **P** |
-[Taylor and Francis Online](https://www.tandfonline.com/) | **S** **B** **P** | Disabled due to required JavaScript
+[Taylor and Francis Online](https://www.tandfonline.com/) | **S** **B** **P** | Broken due to required JavaScript
 [Theses.fr](https://theses.fr/) | **B** **P** | ??
 [World Scientific](https://www.worldscientific.com/) | **B** **P**
 
