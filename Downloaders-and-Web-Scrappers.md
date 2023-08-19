@@ -27,7 +27,7 @@ Website | Features | Notes
 [ScienceDirect](https://www.sciencedirect.com/) | **S** |
 [Scitation](https://www.scitation.org/) | **B** **P** | Supports AIP and AAPT publications
 [Springer](https://link.springer.com/) | **S** **B** **P** |
-[Taylor and Francis Online](https://www.tandfonline.com/) | **S** **B** **P** 
+[Taylor and Francis Online](https://www.tandfonline.com/) | **S** **B** **P** | Disabled due to required JavaScript
 [Theses.fr](https://theses.fr/) | **B** **P** | ??
 [World Scientific](https://www.worldscientific.com/) | **B** **P**
 
