@@ -1,4 +1,4 @@
-**NOTE**: This page is bound to be out of date as the website change.
+**NOTE**: This page is bound to be out of date as the websites change.
 
 This page documents the currently available downloaders in `papis`. These are used when running 
 ```
@@ -10,7 +10,7 @@ and attempt to gather some information from the web page itself such as
 * [**B**] Downloading BibTeX citations files.
 * [**P**] Downloading PDF (or other) documents for the paper.
 
-Below is a list of current (as of December 2022) list of downloaders. As the websites implement anti-web scraping functionality or just normal interface updates, these downloaders can become out of date at any moment.
+Below is a list of current (as of August 2023) list of downloaders. As the websites implement anti-web scraping functionality or just normal interface updates, these downloaders can become out of date at any moment.
 
 Website | Features | Notes
 :- | :- | :-
