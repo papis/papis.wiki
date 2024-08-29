@@ -18,7 +18,7 @@ Website | Features | Notes
 [ACS: American Chemical Society](https://www.acs.org/) | **S** **B** **P** | Broken due to CloudFlare security features
 [Annual Reviews](https://www.annualreviews.org/) | **S** **B** **P** | Broken due to CloudFlare security features
 [APS: American Physical Society](https://www.aps.org/) | **S** **B** **P** |
-[CiteSeerX](https://citeseerx.ist.psu.edu/) | **S** **P** | 
+[CiteSeerX](https://citeseerx.ist.psu.edu/) | **S** **P** | Broken (search and links do not load)
 [Frontiers](https://www.frontiersin.org/) | **S** **B** **P** | ??
 [HAL](https://hal.archives-ouvertes.fr/) | **S** **B** | Other Archives Ouvertes websites are also supported
 [IEEE: Institute of Electrical and Electronics Engineers](https://www.ieee.org/) | **B** **P** | ??
