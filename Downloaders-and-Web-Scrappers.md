@@ -24,7 +24,7 @@ Website | Features | Notes
 [IEEE: Institute of Electrical and Electronics Engineers](https://www.ieee.org/) | **B** **P** | ??
 [IOPscience](https://iopscience.iop.org/) | **S** **B** **P** | Broken due to Radware Captcha
 [Project Euclid](https://projecteuclid.org/) | **S** **B** |
-[ScienceDirect](https://www.sciencedirect.com/) | **S** |
+[ScienceDirect](https://www.sciencedirect.com/) | **S** | Broken
 [Scitation](https://www.scitation.org/) | **B** **P** | Supports AIP and AAPT publications
 [Springer](https://link.springer.com/) | **S** **B** **P** |
 [Taylor and Francis Online](https://www.tandfonline.com/) | **S** **B** **P** | Broken due to required JavaScript
