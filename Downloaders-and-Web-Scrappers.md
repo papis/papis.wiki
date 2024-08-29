@@ -31,7 +31,7 @@ Website | Features | Notes
 [Theses.fr](https://theses.fr/) | **B** **P** | ??
 [World Scientific](https://www.worldscientific.com/) | **B** **P**
 
-Besides these downloaders, a generic web scraping backend is also provided as the `"fallback"` downloader. THis is sufficient for many publishers. It supports getting information from `<meta>` tags in HTML with the formats defined by
+Besides these downloaders, a generic web scraping backend is also provided as the `"fallback"` downloader. This is sufficient for many publishers. It supports getting information from `<meta>` tags in HTML with the formats defined by
 * [Google Scholar citation tags](https://scholar.google.com/intl/en/scholar/inclusion.html#indexing)
 * [Dublin Core specification](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
 * and other custom fields that sometimes appear on websites (curated over time).
